@@ -20,4 +20,4 @@ météo
 ## Résultat
 
 ![Tableau météo](tab.meteo.png.png)
-![Température par ville](temperature-par-ville.png)
+![Température_par_ville](temperature-par-ville.png)
