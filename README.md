@@ -1,2 +1,6 @@
 # METEO
 ARBRE.XML  /  DTD / XML / XSD / HTML
+ARBRE.XML
+météo
+└── mesure [date] +
+    └── ville [nom, température] +
