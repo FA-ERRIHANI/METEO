@@ -19,4 +19,4 @@ météo
 
 ## Résultat
 
-![Tableau météo](tab.meteo.png)
+![Tableau météo](tab.meteo.png.png)
